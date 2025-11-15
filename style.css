@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #f2f8ed;
+  font-family: 'Poppins', sans-serif;
+}
+main {
+  padding: 0 16px;
+}
+h1 {
+  font-size: 57px;
+  font-weight: 700; /* Bold */
+  color: #4ba300;
+  text-align: center;
+  margin: 15px;
+}
+.app-container {
+  background-color: #fbfbfb;
+  height: fit-content;
+  max-width: 660px;
+  margin-inline: auto;
+  border-radius: 15px;
+  padding: 32px 42px;
+  box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.1);
+}
+.title span {
+  color: #61481c;
+}
+.subtitle .sun-icon {
+  font-size: 32px;
+  margin-top: 0;
+  margin-left: 15px;
+  vertical-align: middle;
+}
+.progress-label {
+  font-size: 14px;
+  color: #858585;
+  margin-bottom: 20px;
+}
+.progress-bar {
+  height: 30px;
+  border-radius: 15px;
+  background-color: #48a3001a;
+  margin-bottom: 30px;
+}
+.progress-value {
+  height: 100%;
+  width: 0;
+  border-radius: 15px;
+  background-color: #48a300;
+  font-weight: 500;
+  font-size: 13px;
+  color: #eeffe0;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  transition: width 0.3s ease-in-out;
+}
+.progress-value span {
+  padding-left: 20px;
+  min-width: max-content;
+}
+.error-label {
+  font-size: 12px;
+  color: #ff5151;
+  margin-top: 5px;
+  display: none;
+}
+.show-error .error-label {
+  display: block;
+}
+.goal-container {
+  background-color: #ffffff;
+  height: 82px;
+  border-radius: 17px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  padding: 0 22px;
+  margin-bottom: 40px;
+}
+.custom-checkbox {
+  width: 24px;
+  height: 24px;
+  border: 2px solid #61481c4d;
+  border-radius: 50%;
+  flex-shrink: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.check-icon {
+  display: none;
+}
+.goal-input {
+  border: none;
+  padding-left: 22px;
+  font-family: inherit;
+  font-size: 16px;
+  outline: none;
+  align-self: stretch;
+  width: 100%;
+  font-weight: 500;
+}
+.goal-input::placeholder {
+  color: #d9d9d9;
+}
+.quote {
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+}
+.footer-quote {
+  font-size: 10px;
+  font-weight: 500;
+  color: #858585;
+  text-align: center;
+  margin-top: 50px;
+}
+.completed .custom-checkbox {
+  background-color: #48a300;
+  border-color: #48a300;
+}
+.completed .check-icon {
+  display: block;
+}
+.completed .goal-input {
+  color: #48a300;
+  text-decoration-line: line-through;
+}
+/* .add-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  font-size: 23px;
+  margin-left: auto;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.add-card:hover {
+  background-color: #48a300;
+  color: #ffffff;
+  transform: scale(1.1);
+} */
+@media (max-width: 768px) {
+  .title {
+    font-size: 32px;
+  }
+  .app-container {
+    padding: 16px 32px;
+  }
+  .goal-container {
+    height: 64px;
+    border-radius: 14px;
+    margin-bottom: 24px;
+  }
+  .custom-checkbox {
+    width: 20px;
+    height: 20px;
+  }
+  .footer-quote {
+    margin-top: 15px;
+  }
+  .progress-bar {
+    height: 24px;
+  }
+}
